@@ -1,0 +1,166 @@
+[
+  {
+    "id": "cong-nghe-thong-tin",
+    "name": "Công nghệ thông tin",
+    "group": "cntt",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "khoa-hoc-may-tinh",
+    "name": "Khoa học máy tính",
+    "group": "cntt",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "ky-thuat-phan-mem",
+    "name": "Kỹ thuật phần mềm",
+    "group": "cntt",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "an-toan-thong-tin",
+    "name": "An toàn thông tin",
+    "group": "cntt",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "he-thong-thong-tin",
+    "name": "Hệ thống thông tin",
+    "group": "cntt",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "truyen-thong-da-phuong-tien",
+    "name": "Truyền thông đa phương tiện",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "truyen-thong-bao-chi",
+    "name": "Truyền thông báo chí",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "thuong-mai-dien-tu",
+    "name": "Thương mại điện tử",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "quan-tri-kinh-doanh",
+    "name": "Quản trị kinh doanh",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "logistics",
+    "name": "Logistics",
+    "group": "truyen-thong-kinh-te",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-dien-dien-tu",
+    "name": "Kỹ thuật điện - điện tử",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-o-to",
+    "name": "Kỹ thuật ô tô",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-tu-dong-hoa",
+    "name": "Kỹ thuật tự động hóa",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-cong-nghiep",
+    "name": "Kỹ thuật công nghiệp",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-may-tinh",
+    "name": "Kỹ thuật máy tính",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat-co-khi",
+    "name": "Kỹ thuật cơ khí",
+    "group": "ky-thuat",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  }
+]

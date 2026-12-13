@@ -1,0 +1,898 @@
+[
+  {
+    "id": "hust",
+    "name": "Đại học Bách Khoa Hà Nội",
+    "short": "HUST",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified":  true
+  },
+  {
+    "id": "uet",
+    "name": "Trường Đại học Công nghệ - ĐHQG Hà Nội",
+    "short": "UET",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ptit-hn",
+    "name": "Học viện Công nghệ Bưu chính Viễn thông (Hà Nội)",
+    "short": "PTIT",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat",
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "haui",
+    "name": "Đại học Công nghiệp Hà Nội",
+    "short": "HaUI",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "neu",
+    "name": "Đại học Kinh tế Quốc dân",
+    "short": "NEU",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat",
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "fpt-hn",
+    "name": "Trường Đại học FPT - cơ sở Hà Nội",
+    "short": "FPT",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ftu",
+    "name": "Trường Đại học Ngoại thương",
+    "short": "FTU",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ajc",
+    "name": "Học viện Báo chí và Tuyên truyền",
+    "short": "AJC",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ussh",
+    "name": "Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQG Hà Nội",
+    "short": "USSH",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "dav",
+    "name": "Học viện Ngoại giao",
+    "short": "DAV",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "tmu",
+    "name": "Trường Đại học Thương mại",
+    "short": "TMU",
+    "region": "bac",
+    "city": "Hà Nội",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "dut",
+    "name": "Đại học Bách khoa - Đại học Đà Nẵng",
+    "short": "DUT",
+    "region": "trung",
+    "city": "Đà Nẵng",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "vku",
+    "name": "Trường Đại học Công nghệ thông tin và Truyền thông Việt - Hàn - Đại học Đà Nẵng",
+    "short": "VKU",
+    "region": "trung",
+    "city": "Đà Nẵng",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "husc",
+    "name": "Trường Đại học Khoa học - Đại học Huế",
+    "short": "HUSC",
+    "region": "trung",
+    "city": "Huế",
+    "group_ids": [
+      "cntt",
+      "ky-thuat",
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "vinh",
+    "name": "Trường Đại học Vinh",
+    "short": "Vinh",
+    "region": "trung",
+    "city": "Vinh",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "dtu",
+    "name": "Trường Đại học Duy Tân",
+    "short": "DTU",
+    "region": "trung",
+    "city": "Đà Nẵng",
+    "group_ids": [
+      "cntt",
+      "ky-thuat",
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "fpt-dn",
+    "name": "Trường Đại học FPT - cơ sở Đà Nẵng",
+    "short": "FPT",
+    "region": "trung",
+    "city": "Đà Nẵng",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "due",
+    "name": "Trường Đại học Kinh tế - Đại học Đà Nẵng",
+    "short": "DUE",
+    "region": "trung",
+    "city": "Đà Nẵng",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hce",
+    "name": "Trường Đại học Kinh tế - Đại học Huế",
+    "short": "HCE",
+    "region": "trung",
+    "city": "Huế",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "uit",
+    "name": "Trường Đại học Công nghệ Thông tin - ĐHQG-HCM",
+    "short": "UIT",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hcmus",
+    "name": "Trường Đại học Khoa học Tự nhiên - ĐHQG-HCM",
+    "short": "HCMUS",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hcmut",
+    "name": "Trường Đại học Bách khoa - ĐHQG-HCM",
+    "short": "HCMUT",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "iu",
+    "name": "Trường Đại học Quốc tế - ĐHQG-HCM",
+    "short": "IU",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hcmute",
+    "name": "Trường Đại học Công nghệ Kỹ thuật TP.HCM",
+    "short": "HCMUTE",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "iuh",
+    "name": "Trường Đại học Công nghiệp TP.HCM",
+    "short": "IUH",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ptit-hcm",
+    "name": "Học viện Công nghệ Bưu chính Viễn thông - cơ sở TP.HCM",
+    "short": "PTIT",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "fpt-hcm",
+    "name": "Trường Đại học FPT - cơ sở TP.HCM",
+    "short": "FPT",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "cntt",
+      "ky-thuat"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "cong-nghe-thong-tin",
+      "khoa-hoc-may-tinh",
+      "ky-thuat-phan-mem",
+      "an-toan-thong-tin",
+      "he-thong-thong-tin",
+      "ky-thuat-dien-dien-tu",
+      "ky-thuat-o-to",
+      "ky-thuat-tu-dong-hoa",
+      "ky-thuat-cong-nghiep",
+      "ky-thuat-may-tinh",
+      "ky-thuat-co-khi"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ueh",
+    "name": "Đại học Kinh tế TP.HCM",
+    "short": "UEH",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hcmussh",
+    "name": "Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQG-HCM",
+    "short": "HCMUSSH",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "uel",
+    "name": "Trường Đại học Kinh tế - Luật - ĐHQG-HCM",
+    "short": "UEL",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "ufm",
+    "name": "Trường Đại học Tài chính - Marketing",
+    "short": "UFM",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "hcmulaw",
+    "name": "Trường Đại học Luật TP.HCM",
+    "short": "HCMULaw",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "vlu",
+    "name": "Trường Đại học Văn Lang",
+    "short": "VLU",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  },
+  {
+    "id": "rmit",
+    "name": "Trường Đại học RMIT Việt Nam",
+    "short": "RMIT",
+    "region": "nam",
+    "city": "TP.HCM",
+    "group_ids": [
+      "truyen-thong-kinh-te"
+    ],
+    "type": null,
+    "tuition_per_year": null,
+    "website": null,
+    "major_ids": [
+      "truyen-thong-da-phuong-tien",
+      "truyen-thong-bao-chi",
+      "thuong-mai-dien-tu",
+      "marketing",
+      "quan-tri-kinh-doanh",
+      "logistics"
+    ],
+    "major_ids_verified": true
+  }
+]
