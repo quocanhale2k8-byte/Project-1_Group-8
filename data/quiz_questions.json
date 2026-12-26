@@ -1,0 +1,230 @@
+[
+  {
+    "id": "q1",
+    "topic": "Sở thích",
+    "text": "Nếu góp sức cho hội sách của trường, bạn muốn làm việc nào nhất?",
+    "options": [
+      {
+        "label": "Viết công cụ tra cứu sách theo tên tác giả",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      },
+      {
+        "label": "Tìm hiểu gu đọc của học sinh để chọn sách",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      },
+      {
+        "label": "Thiết kế kệ trưng bày dễ lắp và đủ chắc",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "topic": "Sở thích",
+    "text": "Khi xem một đơn hàng được giao đến nhà, bạn tò mò nhất về điều gì?",
+    "options": [
+      {
+        "label": "Cách cửa hàng cân đối phí giao hàng và lợi nhuận",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      },
+      {
+        "label": "Cách băng chuyền phân loại kiện hàng theo kích thước",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      },
+      {
+        "label": "Cách ứng dụng tìm đường đi ngắn cho tài xế",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "topic": "Sở thích",
+    "text": "Bạn muốn tham gia buổi trải nghiệm nào vào cuối tuần?",
+    "options": [
+      {
+        "label": "Lắp xe mô hình và thử các bộ bánh khác nhau",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      },
+      {
+        "label": "Tạo trò chơi giải đố đơn giản trên máy tính",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      },
+      {
+        "label": "Quay một video giới thiệu điểm đến ở quê mình",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "topic": "Sở thích",
+    "text": "Trong dự án giảm rác thải ở trường, bạn thích thử cách nào?",
+    "options": [
+      {
+        "label": "Tạo biểu đồ tự cập nhật lượng rác mỗi ngày",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      },
+      {
+        "label": "Làm thùng thu gom dễ phân loại và vận chuyển",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      },
+      {
+        "label": "Phỏng vấn các lớp để tìm cách thay đổi thói quen",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "topic": "Thế mạnh",
+    "text": "Trong giờ học, bạn thấy mình làm tốt nhất dạng bài nào?",
+    "options": [
+      {
+        "label": "Vẽ sơ đồ lực và giải thích chuyển động của vật",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      },
+      {
+        "label": "Viết đoạn văn thuyết phục bằng dẫn chứng cụ thể",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      },
+      {
+        "label": "Dùng câu lệnh để giải một bài toán lặp lại",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "topic": "Thế mạnh",
+    "text": "Khi nhóm nhận kết quả khác dự kiến, bạn tự tin nhất ở việc nào?",
+    "options": [
+      {
+        "label": "Đặt câu hỏi để phát hiện chỗ dễ hiểu nhầm trong khảo sát",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      },
+      {
+        "label": "Lần theo từng công thức để tìm chỗ sai trong bảng tính",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      },
+      {
+        "label": "Kiểm tra dụng cụ và đo lại để tìm nguyên nhân sai số",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "topic": "Thế mạnh",
+    "text": "Bạn thấy mình dễ giải thích nội dung nào cho bạn cùng lớp?",
+    "options": [
+      {
+        "label": "Cách đọc bản vẽ để lắp mô hình đúng kích thước",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      },
+      {
+        "label": "Cách chia bài toán phức tạp thành từng bước xử lý",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      },
+      {
+        "label": "Cách xác định chi phí và lợi nhuận của một gian hàng",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      }
+    ]
+  },
+  {
+    "id": "q8",
+    "topic": "Thế mạnh",
+    "text": "Nếu được chọn phần thi thực hành, bạn có lợi thế ở phần nào?",
+    "options": [
+      {
+        "label": "Trình bày ý tưởng và trả lời phản biện của ban giám khảo",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      },
+      {
+        "label": "Đấu nối linh kiện theo sơ đồ trong bộ thí nghiệm",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      },
+      {
+        "label": "Lọc dữ liệu trùng và sắp xếp danh sách trên máy tính",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      }
+    ]
+  },
+  {
+    "id": "q9",
+    "topic": "Mục tiêu",
+    "text": "Sau năm đầu đại học, bạn muốn tự làm được sản phẩm nào?",
+    "options": [
+      {
+        "label": "Một ứng dụng nhắc lịch học theo thời khóa biểu",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      },
+      {
+        "label": "Một kế hoạch ra mắt sản phẩm có dự toán chi phí",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      },
+      {
+        "label": "Một mô hình tưới cây theo độ ẩm của đất",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "topic": "Mục tiêu",
+    "text": "Trong kỳ thực tập, bạn muốn dành nhiều thời gian cho việc gì?",
+    "options": [
+      {
+        "label": "Phân tích phản hồi của khách hàng để cải thiện dịch vụ",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      },
+      {
+        "label": "Kiểm thử phần mềm và sửa lỗi cùng lập trình viên",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      },
+      {
+        "label": "Đo hiệu suất và hiệu chỉnh thiết bị cùng kỹ sư",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "topic": "Mục tiêu",
+    "text": "Nếu làm việc trong ngành giao thông, bạn muốn tạo ra thay đổi nào?",
+    "options": [
+      {
+        "label": "Giúp hành khách xem giờ xe đến chính xác hơn trên ứng dụng",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 1, "ky-thuat": 0 }
+      },
+      {
+        "label": "Cải tiến bộ phận trên xe để giảm hao phí năng lượng",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 0, "ky-thuat": 3 }
+      },
+      {
+        "label": "Tìm cách giúp nhiều sinh viên biết đến vé tháng",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 3, "ky-thuat": 1 }
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "topic": "Mục tiêu",
+    "text": "Bạn muốn người khác tìm đến mình vì khả năng nào trong tương lai?",
+    "options": [
+      {
+        "label": "Thiết kế và cải tiến thiết bị để vận hành bền hơn",
+        "weights": { "cntt": 0, "truyen-thong-kinh-te": 1, "ky-thuat": 3 }
+      },
+      {
+        "label": "Kết nối nhu cầu của khách hàng với sản phẩm phù hợp",
+        "weights": { "cntt": 1, "truyen-thong-kinh-te": 3, "ky-thuat": 0 }
+      },
+      {
+        "label": "Xây dựng hệ thống xử lý dữ liệu nhanh và ổn định",
+        "weights": { "cntt": 3, "truyen-thong-kinh-te": 0, "ky-thuat": 1 }
+      }
+    ]
+  }
+]

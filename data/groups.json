@@ -1,0 +1,28 @@
+[
+  {
+    "id": "cntt",
+    "name": "Công nghệ thông tin",
+    "admission_blocks": [
+      "A01",
+      "A00",
+      "D01"
+    ]
+  },
+  {
+    "id": "truyen-thong-kinh-te",
+    "name": "Truyền thông và kinh tế",
+    "admission_blocks": [
+      "D01",
+      "A01",
+      "A00"
+    ]
+  },
+  {
+    "id": "ky-thuat",
+    "name": "Kỹ thuật",
+    "admission_blocks": [
+      "A01",
+      "A00"
+    ]
+  }
+]

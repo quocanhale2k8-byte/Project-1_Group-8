@@ -1,0 +1,46 @@
+{
+  "TP.HCM": {
+    "dorm": 250000,
+    "shared": 1500000,
+    "single": 3000000,
+    "food": 2100000,
+    "travel": 300000,
+    "other": 600000,
+    "note": "Mức ký túc xá lấy theo giá thấp nhất trong sổ tay ĐHQG-HCM. Giá phòng trọ và các khoản khác là ví dụ cho một người mỗi tháng. Hãy thay bằng số thực tế của bạn.",
+    "source": "ĐH Khoa học Tự nhiên, ĐHQG-HCM – Giá ký túc xá",
+    "url": "https://stsv.hcmus.edu.vn/ky-tuc-xa"
+  },
+  "Hà Nội": {
+    "dorm": 310000,
+    "shared": 1500000,
+    "single": 3000000,
+    "food": 2100000,
+    "travel": 250000,
+    "other": 550000,
+    "note": "Mức ký túc xá tham khảo phòng 8 người tại khu B–C, Hòa Lạc, năm học 2025–2026. Các khoản còn lại là ví dụ cho một người mỗi tháng. Kiểm tra lại giá tại cơ sở bạn học.",
+    "source": "ĐHQG Hà Nội – Ký túc xá Hòa Lạc",
+    "url": "https://vnu.edu.vn/dhqghn-bao-dam-cho-o-chat-luong-cao-cho-toan-bo-sinh-vien-hoc-tap-tai-hoa-lac-post38682.html"
+  },
+  "Đà Nẵng": {
+    "dorm": 400000,
+    "shared": 1100000,
+    "single": 2200000,
+    "food": 1800000,
+    "travel": 200000,
+    "other": 500000,
+    "note": "Dự toán lấy mốc thấp nhất của ký túc xá ĐH Sư phạm Đà Nẵng làm ví dụ cho một tháng. Giá này chưa gồm điện, nước và dịch vụ. Các khoản còn lại là giả định cho một người.",
+    "source": "ĐH Sư phạm, ĐH Đà Nẵng – Giá ký túc xá",
+    "url": "https://ued.udn.vn/nguoi-hoc-new/ktx/"
+  },
+  "Khác": {
+    "dorm": 240000,
+    "shared": 750000,
+    "single": 1500000,
+    "food": 1800000,
+    "travel": 200000,
+    "other": 450000,
+    "note": "Ví dụ tại Huế, với mức ký túc xá của phòng 5 người khu B1 hoặc B2 Trường Bia theo bảng giá tháng 7/2025. Các khoản khác là giả định. Nếu học ở địa phương khác, hãy nhập lại toàn bộ chi phí.",
+    "source": "Đại học Huế – Bảng giá ký túc xá Trường Bia",
+    "url": "https://ssc.hueuni.edu.vn/trang/bang-gia-quy-dinh"
+  }
+}
