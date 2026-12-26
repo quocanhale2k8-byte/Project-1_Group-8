@@ -1,10 +1,10 @@
-# UniPath – Đọc và cập nhật dữ liệu chi phí
+# Compass – Đọc và cập nhật dữ liệu chi phí
 
 Bản demo dùng **49 lựa chọn tại 11 trường hoặc cơ sở đào tạo** cho năm học 2026–2027. Có 21 lựa chọn tại Hà Nội, 4 tại Đà Nẵng và 24 tại TP.HCM, thuộc 18 ngành hoặc hướng tra cứu. Hai cơ sở PTIT được tính riêng. Danh mục này chỉ bao gồm những chương trình nhóm đã chọn để minh họa. Nếu tìm không thấy một ngành, hãy kiểm tra thêm ở trang tuyển sinh của trường.
 
 ## Đọc đúng mức học phí
 
-Chọn đúng cơ sở học, năm tuyển sinh và hệ đào tạo trước khi so sánh. Nếu trường chỉ công bố khung chung, UniPath giữ nguyên hai đầu khoảng và ghi phạm vi trong mục ghi chú. Ví dụ, trường Mở TP.HCM công bố 26,5–32 triệu đồng cho hệ chuẩn. Mức 26,5 triệu chưa chắc là học phí ngành Khoa học máy tính.
+Chọn đúng cơ sở học, năm tuyển sinh và hệ đào tạo trước khi so sánh. Nếu trường chỉ công bố khung chung, Compass giữ nguyên hai đầu khoảng và ghi phạm vi trong mục ghi chú. Ví dụ, trường Mở TP.HCM công bố 26,5–32 triệu đồng cho hệ chuẩn. Mức 26,5 triệu chưa chắc là học phí ngành Khoa học máy tính.
 
 Trong bảng dưới đây, đơn vị là **triệu đồng cho một năm học**, trước khi trừ học bổng cá nhân. Một số trường công bố mức bình quân hoặc dự kiến. Người học nên xem thông báo thu của trường theo đúng khóa và số tín chỉ trước khi đóng tiền.
 

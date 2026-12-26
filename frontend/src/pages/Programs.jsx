@@ -11,7 +11,7 @@ export function Detail({ p, selected, toggle }) {
         {p.school} · {p.city}
       </p>
       <small>
-        Thông tin ngành mang tính định hướng. Xem chương trình cụ thể trên trang của trường.
+        Môn học có thể khác nhau giữa các trường. Xem chương trình cụ thể trên trang của trường.
       </small>
       <div className="actions">
         <SelectProgram {...{ p, selected, toggle }} />
@@ -33,13 +33,10 @@ export function Detail({ p, selected, toggle }) {
             <p>{d.skills.join(', ')}.</p>
           </div>
           <div>
-            <h2>Có thể tìm hiểu công việc nào?</h2>
+            <h2>Ra trường làm gì?</h2>
             <p>{d.jobs.join(', ')}.</p>
             <Salary profile={d} />
-            <small>
-              Lương phụ thuộc vị trí và kinh nghiệm. Đây là ví dụ thị trường, không phải mức đảm bảo
-              cho sinh viên của trường.
-            </small>
+            <small>Mức lương chỉ để tham khảo và thay đổi theo vị trí, kinh nghiệm.</small>
           </div>
           <div>
             <h2>Thử sức trong một buổi</h2>

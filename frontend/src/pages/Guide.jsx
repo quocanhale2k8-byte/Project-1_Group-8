@@ -4,7 +4,7 @@ export function Guide() {
   return (
     <section>
       <h1>Cẩm nang tân sinh viên</h1>
-      <p className="lead">Từ lúc đăng ký nguyện vọng đến những buổi học đầu tiên.</p>
+      <p className="lead">Chọn một chủ đề để xem hướng dẫn và câu hỏi thường gặp.</p>
       <div className="guide">
         {handbook.map((h, i) => (
           <details key={h.title} open={i === 0}>

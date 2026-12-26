@@ -1,4 +1,4 @@
-# Demo UniPath trong 3 phút
+# Demo Compass trong 3 phút
 
 **Tình huống**
 Một học sinh muốn tìm hiểu Khoa học máy tính ở TP.HCM. Gia đình có thể dành 80 triệu đồng cho năm đầu. Nếu ở ghép 10 tháng, hai lựa chọn đang cân nhắc có vừa ngân sách không?
@@ -26,4 +26,4 @@ Nguồn [TDTU](https://admission.tdtu.edu.vn/hoc-tai-tdtu/hoc-phi-hoc-bong-2026)
 
 Mỗi năm tính 10 tháng sinh hoạt. Khoản đầu khóa 2 triệu chỉ cộng một lần trong toàn khóa. Dự toán bốn năm giữ nguyên chi phí, chưa tự trừ học bổng. Nếu nhập 75 triệu cho OU, cần xác minh học phí vì ngân sách nằm giữa hai cận.
 
-**Câu trả lời về nền tảng.** UniPath là web responsive viết bằng React và Tailwind CSS. [Bản máy tính](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-256) và [bản điện thoại](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-585) dùng chung luồng. Thu hẹp trình duyệt để cho thấy menu và bộ lọc thay đổi ngay trên cùng trang.
+Compass dùng React và Tailwind CSS để hiển thị cùng một trang web ở nhiều kích thước màn hình. [Bản máy tính](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-256) và [bản điện thoại](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-585) dùng chung luồng. Thu hẹp trình duyệt để cho thấy menu và bộ lọc thay đổi ngay trên cùng trang.

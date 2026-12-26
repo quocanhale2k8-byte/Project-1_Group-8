@@ -18,7 +18,7 @@ class Boundary extends Component {
     return this.state.failed ? (
       <main>
         <h1>Chưa tải được dữ liệu</h1>
-        <p>Hãy mở lại bản UniPath đầy đủ hoặc tải lại trang.</p>
+        <p>Tải lại trang để tiếp tục tra cứu.</p>
         <button onClick={() => location.reload()}>Thử lại</button>
       </main>
     ) : (
@@ -26,11 +26,14 @@ class Boundary extends Component {
     )
   }
 }
+const compareKey = 'compass.1.compare'
+
 function initialSelection() {
   try {
-    const a = JSON.parse(localStorage.getItem('unipath.1.compare'))
-    return Array.isArray(a)
-      ? [...new Set(a)].filter((id) => rows.some((p) => p.id === id)).slice(0, 3)
+    const saved = localStorage.getItem(compareKey) ?? localStorage.getItem('unipath.1.compare')
+    const ids = JSON.parse(saved)
+    return Array.isArray(ids)
+      ? [...new Set(ids)].filter((id) => rows.some((p) => p.id === id)).slice(0, 3)
       : []
   } catch {
     return []
@@ -54,7 +57,7 @@ function App() {
   }, [])
   useEffect(() => {
     try {
-      localStorage.setItem('unipath.1.compare', JSON.stringify(selected))
+      localStorage.setItem(compareKey, JSON.stringify(selected))
     } catch {
       /* Vẫn dùng được trong bộ nhớ */
     }
@@ -119,8 +122,8 @@ function App() {
         </div>
       )}
       <footer>
-        <b>UniPath</b>
-        <small>Tra cứu ngành học và chi phí đại học.</small>
+        <b>Compass</b>
+        <small>Tra cứu ngành học và chi phí đại học</small>
       </footer>
     </div>
   )

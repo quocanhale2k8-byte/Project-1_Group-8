@@ -75,7 +75,7 @@ export function Cost({ p, onChoose }) {
     <section>
       <h1>Dự toán chi phí học đại học</h1>
       <p className="lead">
-        Các khoản nhập bằng đồng cho một người. Bạn có thể thay số mẫu bằng chi tiêu thực tế.
+        Chọn trường và ngành, sau đó sửa các khoản chi theo dự tính của bạn. Đơn vị tính là đồng.
       </p>
       <div className="duo calculator">
         <section>
@@ -175,11 +175,11 @@ export function Cost({ p, onChoose }) {
             {Object.keys(labels).map(field)}
           </div>
           <p className="note">
-            {c.note} Đổi khu vực sẽ nạp lại chi phí mẫu. Đổi hình thức ở chỉ thay tiền ở.
+            {c.note} Khi đổi khu vực, các khoản sinh hoạt sẽ trở về mức mẫu của khu vực mới.
           </p>
           <Source href={c.url}>{c.source}</Source>
           <div className="actions">
-            <button onClick={() => set(preset(program))}>Đặt lại số mẫu</button>
+            <button onClick={() => set(preset(program))}>Dùng lại mức chi mẫu</button>
             <a href={'#detail/' + id}>Xem chi tiết ngành</a>
           </div>
         </section>
@@ -195,7 +195,7 @@ export function Cost({ p, onChoose }) {
                 <p className="status">
                   <b>
                     {status === 'check'
-                      ? 'Cần xác minh học phí. Ngân sách nằm trong khoảng dự toán.'
+                      ? 'Ngân sách có thể đủ, tùy mức học phí. Bạn nên hỏi trường về mức thu của ngành này.'
                       : status === 'over'
                         ? 'Thiếu ít nhất ' + money(data.yearly[0] - amount(f.budget))
                         : 'Trong ngân sách. Còn ít nhất ' +
@@ -222,9 +222,8 @@ export function Cost({ p, onChoose }) {
                 ))}
               </dl>
               <small>
-                Giả định học phí và sinh hoạt phí không tăng, mỗi năm ở {f.months} tháng. Khoản đầu
-                khóa chỉ tính một lần. Bốn năm là kịch bản tham khảo, thời gian học thực tế tùy
-                chương trình.
+                Dự toán 4 năm giữ nguyên học phí và tính {f.months} tháng sinh hoạt mỗi năm. Khoản
+                đầu khóa chỉ cộng một lần. Thời gian học thực tế tùy chương trình.
               </small>
               <button className="primary w-full mt-5" onClick={() => window.print()}>
                 In dự toán

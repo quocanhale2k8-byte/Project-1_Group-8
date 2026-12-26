@@ -1,4 +1,4 @@
-# UniPath — Thiết kế màn hình và luồng sử dụng
+# Compass — Thiết kế màn hình và luồng sử dụng
 
 **Project 1, Đề tài 8, Tuần 2**
 **Thiết kế giao diện** — Quốc An
@@ -8,7 +8,7 @@ Người học cần trả lời ba câu hỏi. Mình muốn tìm hiểu nhóm n
 
 ## 1. Bản thiết kế và luồng chính
 
-[Mở thiết kế UniPath của Quốc An trong Figma](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-584) hoặc [xem sơ đồ ở kích thước gốc](design/luong-su-dung.svg).
+[Mở thiết kế gốc của Quốc An trong Figma](https://www.figma.com/design/PgXOM4R1qnOsop26V1ucEz/UniPath?node-id=1-584) hoặc [xem sơ đồ ở kích thước gốc](design/luong-su-dung.svg).
 
 ![Ba điểm bắt đầu gồm trắc nghiệm, tra cứu và tính chi phí. Người học có thể so sánh hai đến ba chương trình, sửa lựa chọn hoặc thay đổi dự toán.](design/luong-su-dung.svg)
 
@@ -152,7 +152,7 @@ Phần **Đọc số liệu việc làm sau tốt nghiệp** lấy riêng từ [
 | `POST /api/estimate` | `low, high, rent, food, travel, other, months, once` | Các tổng ở mục 4. Giao diện đối chiếu ngân sách riêng. |
 | `GET /api/handbook` | Không có | Năm chủ đề và câu hỏi thường gặp. |
 
-Chỉ danh sách so sánh được lưu qua lần tải lại bằng khóa `unipath.1.compare` trong `localStorage`. Khi đọc lại, bỏ mã trùng, mã đã mất và chỉ giữ tối đa ba mục. Nếu trình duyệt chặn ghi, danh sách vẫn dùng được trong bộ nhớ. Bộ lọc và bài trắc nghiệm ở trong phiên đang mở. Dự toán gắn với màn hình hiện tại, nên in trước khi rời trang nếu muốn giữ lại.
+Chỉ danh sách so sánh được lưu qua lần tải lại bằng khóa `compass.1.compare` trong `localStorage`. Nếu chưa có danh sách mới, Compass đọc lại lựa chọn đã lưu ở phiên bản cũ trên cùng địa chỉ. Ứng dụng bỏ mã trùng hoặc đã mất và chỉ giữ tối đa ba mục. Nếu trình duyệt chặn ghi, danh sách vẫn dùng được trong bộ nhớ. Bộ lọc và bài trắc nghiệm ở trong phiên đang mở. Dự toán gắn với màn hình hiện tại, nên in trước khi rời trang nếu muốn giữ lại.
 
 ### Các tình huống cần thử khi ghép giao diện
 

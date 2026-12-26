@@ -32,10 +32,10 @@ Muốn lưu ảnh, đặt biến môi trường `SCREENSHOTS` thành đường d
 
 | Phạm vi | Quan sát |
 | --- | --- |
-| Tải trang | Đúng tiêu đề UniPath, nội dung hiển thị, không có lớp lỗi Vite hay lỗi và cảnh báo trong console. |
+| Tải trang | Tiêu đề, biểu tượng, liên kết về trang chủ và chân trang đều hiển thị đúng. Không có lỗi hoặc cảnh báo trong console. |
 | Trắc nghiệm | Chặn đáp án trống, hủy thao tác thoát, mở đủ 12 câu, sửa câu 1 và xem kết quả 36/36 của nhóm đầu. Dữ liệu thử đồng hạng đạt 16–16–16. |
 | Tra cứu | “khoa hoc may tinh” ở TP.HCM có 3 kết quả. Với trần 32 triệu chỉ còn OU. Thử 0 đồng cho danh sách rỗng rồi xóa điều kiện để khôi phục 49 mục. |
-| So sánh | TDTU và OU giữ đúng số tiền và khoảng chi phí. Thêm chương trình thứ ba được, thứ tư bị chặn. Tải lại trang vẫn giữ ba lựa chọn. Bỏ một lựa chọn còn hai. |
+| So sánh | TDTU và OU giữ đúng số tiền và khoảng chi phí. Thêm chương trình thứ ba được, thứ tư bị chặn. Tải lại trang vẫn giữ ba lựa chọn. Danh sách từ bản cũ được khôi phục một lần. Mục đã bỏ không xuất hiện lại sau khi tải trang. |
 | Dự toán | Mẫu TDTU cho 83.590.000 đồng năm đầu và 328.360.000 đồng trong bốn năm. Tiền ở còn 1.100.000 đồng cho kết quả 79.590.000 đồng năm đầu. Ô trống, chữ, số âm, thập phân đều ẩn kết quả cũ. |
 | Cẩm nang | Mở được trả lời về hồ sơ và đối chiếu nguồn. Kiểm tra định dạng HTTPS của liên kết bằng mã, không dùng kiểm thử này để xác nhận nội dung hay tình trạng từng website. |
 | API | Năm ca kiểm tra lọc, trọng số không xuất hiện trong GET câu hỏi, chấm điểm, dự toán và phản hồi 400 khi dữ liệu đầu vào sai. |

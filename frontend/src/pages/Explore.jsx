@@ -17,7 +17,7 @@ export function Home({ find }) {
       <div className="duo home-top">
         <section>
           <h1>Tìm ngành học và trường đại học</h1>
-          <p className="lead">Xem nội dung học, học phí và những lựa chọn bạn đang cân nhắc.</p>
+          <p className="lead">Xem từng ngành học gì, ra trường làm gì và học phí bao nhiêu.</p>
           <form
             onSubmit={(e) => {
               e.preventDefault()
@@ -46,7 +46,7 @@ export function Home({ find }) {
         </section>
         <section className="quiz-promo">
           <h2>Chưa biết chọn ngành?</h2>
-          <p>Thử trả lời vài câu về sở thích và cách bạn học.</p>
+          <p>Chọn những việc bạn thích làm để xem nhóm ngành nào hợp với mình.</p>
           <small>12 câu · Khoảng 5 phút</small>
           <a className="button w-full" href="#quiz">
             Làm trắc nghiệm
@@ -66,8 +66,8 @@ export function Home({ find }) {
           </div>
         </section>
         <section className="cost-promo">
-          <h2>Ngoài học phí còn gì?</h2>
-          <p>Tiền ở, ăn uống, đi lại và các khoản đầu năm cũng cần tính vào ngân sách.</p>
+          <h2>Năm nhất cần bao nhiêu tiền?</h2>
+          <p>Thử đổi từ ở trọ sang ký túc xá để xem cả năm tiết kiệm được bao nhiêu.</p>
           <a href="#cost">Tính thử chi phí →</a>
         </section>
       </div>
@@ -210,10 +210,7 @@ export function Search({ filters, setFilters, selected, toggle, picks }) {
           {!data.length && (
             <div className="empty">
               <h2>Chưa có kết quả phù hợp</h2>
-              <p>
-                Thử tên ngắn hơn hoặc bỏ giới hạn học phí. Danh sách chỉ gồm những chương trình đã
-                có nguồn học phí.
-              </p>
+              <p>Thử tìm bằng tên viết tắt hoặc bỏ giới hạn học phí.</p>
               <button onClick={reset}>Xóa bộ lọc</button>
             </div>
           )}

@@ -16,7 +16,7 @@ export function Quiz({ quiz, setQuiz, find }) {
   }
   function next() {
     if (answers[index] === undefined) {
-      setError('Bạn chưa chọn câu trả lời. Hãy chọn một phương án để tiếp tục.')
+      setError('Bạn chưa chọn câu trả lời.')
       return
     }
     if (editing || index === total - 1) update({ step: 'review', editing: false })
@@ -36,9 +36,7 @@ export function Quiz({ quiz, setQuiz, find }) {
       {step === 'intro' && (
         <>
           <h1>Bạn hợp với nhóm ngành nào?</h1>
-          <p className="lead">
-            Trả lời vài câu về sở thích, thế mạnh và điều bạn muốn ở công việc sau này.
-          </p>
+          <p className="lead">Bạn thích làm gì và muốn công việc sau này như thế nào?</p>
           <b>{total} câu hỏi · Khoảng 5 phút</b>
           <ul className="divided list-disc list-inside space-y-3">
             <li>Chọn câu trả lời gần với bạn nhất.</li>
@@ -49,8 +47,7 @@ export function Quiz({ quiz, setQuiz, find }) {
             Bắt đầu
           </button>
           <p className="note">
-            Kết quả giúp bạn chọn nhóm ngành để tìm hiểu thêm. Hãy cân nhắc cả chương trình học và
-            điều kiện của mình.
+            Sau khi xem kết quả, bạn có thể tra cứu các ngành và trường trong từng nhóm.
           </p>
         </>
       )}
@@ -163,12 +160,12 @@ export function Quiz({ quiz, setQuiz, find }) {
         <>
           <h1>Gợi ý nhóm ngành</h1>
           <p className="lead">
-            Ba nhóm được xếp theo câu trả lời của bạn. Mỗi lựa chọn cộng 3, 1 và 0 điểm lần lượt cho
-            ba nhóm theo mức liên quan.
+            Mỗi câu trả lời cộng 3 điểm cho nhóm gần nhất với sở thích của bạn, 1 điểm cho nhóm tiếp
+            theo và 0 điểm cho nhóm còn lại.
           </p>
           {new Set(result.map((r) => r.score)).size < result.length && (
             <p className="note">
-              Có nhóm đồng điểm. Hãy thử một hoạt động của từng nhóm trước khi quyết định.
+              Có nhóm bằng điểm nhau. Bạn có thể xem mục “Thử sức trong một buổi” của từng ngành.
             </p>
           )}
           {result.map((r) => {
@@ -183,8 +180,8 @@ export function Quiz({ quiz, setQuiz, find }) {
                   </p>
                   <p>
                     {r.hits.length
-                      ? 'Hoạt động bạn chọn có liên quan nhất đến nhóm này là “' + r.hits[0] + '”.'
-                      : 'Bạn chưa chọn hoạt động nào ưu tiên nhóm này. Hãy đọc thêm nội dung học.'}
+                      ? 'Một lựa chọn của bạn thuộc nhóm này là “' + r.hits[0] + '”.'
+                      : 'Không có câu trả lời nào của bạn cộng 3 điểm cho nhóm này.'}
                   </p>
                   <div className="actions">
                     <button className="link" onClick={() => find({ group: r.id })}>

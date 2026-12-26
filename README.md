@@ -1,8 +1,8 @@
-# UniPath
+# Compass
 
-Web tra cứu ngành học và dự toán chi phí đại học của nhóm 8, Project 1. Bản tuần 3 giúp học sinh đang chọn ngành và sinh viên năm nhất đối chiếu hướng nghề với số tiền gia đình có thể chuẩn bị.
+Website hướng nghiệp của nhóm 8, Project 1. Compass giúp học sinh tìm hiểu ngành học, so sánh các trường và tính số tiền cần chuẩn bị cho năm nhất.
 
-Ví dụ, với 80 triệu đồng cho năm đầu, một bạn muốn học Khoa học máy tính ở TP.HCM có thể tìm hai chương trình, kiểm tra nguồn học phí, rồi thử thay đổi tiền thuê nhà để xem chênh lệch. [Kịch bản trình bày 3 phút](docs/DEMO.md) có sẵn số liệu để đối chiếu.
+Với 80 triệu đồng, một sinh viên Khoa học máy tính ở TP.HCM có đủ tiền học và ở trọ trong năm đầu không? [Kịch bản demo 3 phút](docs/DEMO.md) so sánh hai trường và cho thấy tiền thuê nhà ảnh hưởng đến kết quả thế nào.
 
 ![Giao diện tra cứu trên máy tính](docs/design/desktop.png)
 

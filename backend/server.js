@@ -19,5 +19,5 @@ app.use((err, _req, res, _next) =>
 )
 if (process.argv[1] === fileURLToPath(import.meta.url))
   app.listen(Number(process.env.PORT || 3000), '127.0.0.1', () =>
-    console.log('UniPath http://127.0.0.1:' + (process.env.PORT || 3000)),
+    console.log('Compass http://127.0.0.1:' + (process.env.PORT || 3000)),
   )

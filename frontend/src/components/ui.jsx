@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { cities } from '../../../backend/catalog.js'
+import compass from '../compass.svg?inline'
 export const money = (n) => n.toLocaleString('vi-VN') + ' đ'
 export const range = ([low, high]) =>
   low === high ? money(low) : low.toLocaleString('vi-VN') + ' – ' + money(high)
@@ -20,7 +21,8 @@ export function Header({ route, count }) {
   return (
     <header className="site">
       <a className="brand" href="#home" onClick={() => setOpen(false)}>
-        UniPath
+        <img src={compass} alt="" width="30" height="30" />
+        Compass
       </a>
       <button className="menu" aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? 'Đóng' : 'Menu'}
@@ -81,7 +83,7 @@ export function Salary({ profile }) {
       <Source href={profile.salaryUrl}>{profile.salarySource}</Source>
     </>
   ) : (
-    <p>Chưa có số liệu lương khởi điểm đủ căn cứ.</p>
+    <p>Chưa có số liệu về lương khởi điểm.</p>
   )
 }
 export function MoneyInput({ title, value, onChange, error, placeholder = '0', optional = false }) {
