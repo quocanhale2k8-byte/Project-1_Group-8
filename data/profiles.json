@@ -1,0 +1,431 @@
+{
+  "cong-nghe-thong-tin": {
+    "summary": "Bạn học cách đưa phần mềm, dữ liệu và mạng máy tính vào công việc hằng ngày của một tổ chức, từ quản lý đơn hàng đến theo dõi doanh thu.",
+    "jobs": [
+      "Chuyên viên phân tích dữ liệu",
+      "Lập trình viên web",
+      "Chuyên viên vận hành hệ thống"
+    ],
+    "skills": [
+      "Thiết kế cơ sở dữ liệu",
+      "Lập trình ứng dụng",
+      "Trực quan hóa dữ liệu"
+    ],
+    "subjects": [
+      "Nhập môn lập trình",
+      "Cơ sở dữ liệu",
+      "Mạng máy tính"
+    ],
+    "example": "Lập bảng 10 đơn hàng giả định. Tạo bộ lọc tìm đơn chưa giao và biểu đồ doanh thu theo ngày.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-cong-nghe-thong-tin",
+    "source": "UIT",
+    "salary": "Chuyên viên phân tích dữ liệu có dưới 1 năm kinh nghiệm được chào mức 8,1–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-data-analyst.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "khoa-hoc-may-tinh": {
+    "summary": "Bạn học cách biến một bài toán thành các bước máy tính thực hiện được, rồi so sánh độ chính xác và tốc độ của từng cách giải.",
+    "jobs": [
+      "Lập trình viên",
+      "Kỹ sư trí tuệ nhân tạo",
+      "Nghiên cứu viên khoa học máy tính"
+    ],
+    "skills": [
+      "Phân tích bài toán",
+      "Thiết kế thuật toán",
+      "Đánh giá kết quả thử nghiệm"
+    ],
+    "subjects": [
+      "Cấu trúc dữ liệu và giải thuật",
+      "Hệ điều hành",
+      "Trí tuệ nhân tạo"
+    ],
+    "example": "Viết hướng dẫn tìm hai số lớn nhất trong một dãy. Nhờ bạn thử với dãy có hai số lớn nhất bằng nhau rồi sửa bước dễ gây nhầm.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-khoa-hoc-may-tinh",
+    "source": "UIT",
+    "salary": "Lập trình viên có dưới 1 năm kinh nghiệm được chào mức 10–20 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-lap-trinh-vien.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-phan-mem": {
+    "summary": "Bạn theo sát một ứng dụng từ lúc tìm hiểu người dùng cần gì đến khi viết mã, kiểm thử, phát hành và sửa lỗi.",
+    "jobs": [
+      "Nhân viên kiểm thử phần mềm",
+      "Kỹ sư phát triển phần mềm",
+      "Lập trình viên trò chơi"
+    ],
+    "skills": [
+      "Phân tích yêu cầu",
+      "Thiết kế phần mềm",
+      "Viết kịch bản kiểm thử"
+    ],
+    "subjects": [
+      "Công nghệ phần mềm",
+      "Kiểm thử phần mềm",
+      "Phát triển ứng dụng web"
+    ],
+    "example": "Vẽ màn hình đăng ký câu lạc bộ. Viết ba tình huống kiểm thử khi người dùng bỏ trống tên, nhập sai email hoặc đăng ký hai lần.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-ky-thuat-phan-mem",
+    "source": "UIT",
+    "salary": "Nhân viên kiểm thử phần mềm có dưới 1 năm kinh nghiệm được chào mức 8–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-tester.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "an-toan-thong-tin": {
+    "summary": "Bạn học cách bảo vệ dữ liệu, nhận biết hoạt động bất thường và phối hợp xử lý khi có sự cố trên hệ thống.",
+    "jobs": [
+      "Chuyên viên phân tích an toàn thông tin",
+      "Kỹ sư an ninh mạng"
+    ],
+    "skills": [
+      "Đánh giá rủi ro",
+      "Phân tích cảnh báo",
+      "Phối hợp xử lý sự cố"
+    ],
+    "subjects": [
+      "An ninh mạng",
+      "Bảo mật thông tin",
+      "Quản trị mạng an toàn"
+    ],
+    "example": "Vẽ bảng phân quyền cho thư mục của một câu lạc bộ giả định. Chọn ai được xem, sửa hoặc chia sẻ từng tệp và giải thích lựa chọn.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-an-toan-thong-tin",
+    "source": "UIT",
+    "salary": "Chuyên viên phân tích an toàn thông tin mới ra trường có mức tham khảo 10–15 triệu đồng/tháng (2026).",
+    "salaryUrl": "https://daihoc.fpt.edu.vn/huong-nghiep/nganh-an-toan-thong-tin-co-de-xin-viec-khong/",
+    "salarySource": "ĐH FPT – An toàn thông tin"
+  },
+  "he-thong-thong-tin": {
+    "summary": "Bạn tìm hiểu cách một đơn vị làm việc rồi thiết kế quy trình và phần mềm để các bộ phận dùng chung dữ liệu chính xác.",
+    "jobs": [
+      "Chuyên viên phân tích nghiệp vụ",
+      "Quản trị viên cơ sở dữ liệu",
+      "Chuyên viên triển khai phần mềm"
+    ],
+    "skills": [
+      "Khảo sát nhu cầu",
+      "Mô hình hóa quy trình",
+      "Tổ chức dữ liệu"
+    ],
+    "subjects": [
+      "Phân tích và thiết kế hệ thống",
+      "Hoạch định nguồn lực doanh nghiệp",
+      "Khai phá dữ liệu"
+    ],
+    "example": "Mô tả quy trình mượn sách của thư viện bằng sơ đồ. Ghi rõ ai cập nhật dữ liệu ở mỗi bước và cách xử lý khi trả sách trễ.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-he-thong-thong-tin",
+    "source": "UIT",
+    "salary": "Chuyên viên phân tích nghiệp vụ có dưới 1 năm kinh nghiệm được chào mức 10–20 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-business-analyst.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "truyen-thong-da-phuong-tien": {
+    "summary": "Bạn kết hợp hình ảnh, chữ viết, âm thanh và video để kể một câu chuyện phù hợp với người xem trên từng kênh.",
+    "jobs": [
+      "Biên tập viên video",
+      "Chuyên viên thiết kế đồ họa",
+      "Biên tập viên nội dung số"
+    ],
+    "skills": [
+      "Xây dựng kịch bản",
+      "Thiết kế bố cục",
+      "Dựng hình và xử lý âm thanh"
+    ],
+    "subjects": [
+      "Thiết kế đồ họa",
+      "Sản xuất video",
+      "Sáng tạo nội dung số"
+    ],
+    "example": "Dùng điện thoại quay ba cảnh về một góc học tập. Dựng thành video 30 giây rồi thử xem người khác có hiểu câu chuyện khi tắt âm thanh không.",
+    "url": "https://tuyensinh.ntt.edu.vn/nganh-hoc/truyen-thong-da-phuong-tien/126",
+    "source": "ĐH Nguyễn Tất Thành",
+    "salary": "Biên tập viên video có dưới 1 năm kinh nghiệm được chào mức 9–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-video-editor.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "truyen-thong-bao-chi": {
+    "summary": "Bạn học cách tìm và kiểm chứng thông tin, phỏng vấn nhân vật rồi biên tập thành tin, bài hoặc phóng sự cho từng kênh báo chí.",
+    "jobs": [
+      "Biên tập viên",
+      "Phóng viên"
+    ],
+    "skills": [
+      "Đặt câu hỏi phỏng vấn",
+      "Đối chiếu nguồn tin",
+      "Viết và biên tập tin"
+    ],
+    "subjects": [
+      "Ảnh báo chí",
+      "Viết cho báo in và báo điện tử",
+      "Công nghệ truyền thông số"
+    ],
+    "example": "Chọn một sự kiện của trường. Đối chiếu thông báo với lời kể của người tham dự, viết bản tin 120 chữ và ghi lại chi tiết chưa thể xác nhận.",
+    "url": "https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2023_11/ctdt-nganh-bao-chi_2.pdf#page=3",
+    "source": "ĐH KHXH&NV, ĐHQG Hà Nội – Báo chí",
+    "salary": "Biên tập viên có dưới 1 năm kinh nghiệm được chào mức 9–14,5 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-bien-tap-vien.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "thuong-mai-dien-tu": {
+    "summary": "Bạn học cách vận hành gian hàng trực tuyến, từ giới thiệu sản phẩm, thu hút khách đến thanh toán, giao hàng và phân tích đơn bán.",
+    "jobs": [
+      "Nhân viên marketing kỹ thuật số",
+      "Chuyên viên kinh doanh thương mại điện tử",
+      "Chuyên viên tư vấn giải pháp thương mại điện tử"
+    ],
+    "skills": [
+      "Quản lý gian hàng",
+      "Phân tích dữ liệu đơn hàng",
+      "Lập kế hoạch quảng bá trực tuyến"
+    ],
+    "subjects": [
+      "Marketing kỹ thuật số",
+      "Phân tích dữ liệu thương mại điện tử",
+      "Hệ thống thanh toán điện tử"
+    ],
+    "example": "Soạn trang bán một cuốn sách cũ. Tính số tiền còn lại sau phí sàn và trợ giá vận chuyển với hai mức giá bán giả định.",
+    "url": "https://tuyensinh.ueh.edu.vn/bai-viet/thuong-mai-dien-tu-dai-hoc-chinh-quy-chuong-trinh-chuan/",
+    "source": "UEH",
+    "salary": "Nhân viên marketing kỹ thuật số có dưới 1 năm kinh nghiệm được chào mức 9–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-digital-marketing.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "marketing": {
+    "summary": "Bạn tìm hiểu vì sao khách hàng chọn một sản phẩm, lập kế hoạch tiếp cận họ và đo hiệu quả của từng chiến dịch.",
+    "jobs": [
+      "Nhân viên marketing",
+      "Chuyên viên nghiên cứu thị trường",
+      "Nhân viên nhãn hàng"
+    ],
+    "skills": [
+      "Khảo sát nhu cầu",
+      "Phân tích hành vi mua sắm",
+      "Đo hiệu quả chiến dịch"
+    ],
+    "subjects": [
+      "Nghiên cứu marketing",
+      "Quản trị thương hiệu",
+      "Truyền thông marketing tích hợp"
+    ],
+    "example": "Hỏi ba người bạn vì sao họ chọn quán ăn trưa. Viết hai lời giới thiệu cho cùng một quán rồi hỏi họ lời nào thuyết phục hơn và vì sao.",
+    "url": "https://tuyensinh.ueh.edu.vn/bai-viet/marketing-dai-hoc-chinh-quy-chuong-trinh-chuan/",
+    "source": "UEH",
+    "salary": "Nhân viên marketing có dưới 1 năm kinh nghiệm được chào mức 8–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-nhan-vien-marketing.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "quan-tri-kinh-doanh": {
+    "summary": "Bạn học cách phối hợp nhân sự, tiền và thời gian để một nhóm đạt mục tiêu kinh doanh, đồng thời theo dõi và điều chỉnh kế hoạch.",
+    "jobs": [
+      "Nhân viên kinh doanh",
+      "Chuyên viên nhân sự",
+      "Chuyên viên kế hoạch"
+    ],
+    "skills": [
+      "Lập kế hoạch công việc",
+      "Phân bổ nguồn lực",
+      "Giao tiếp với khách hàng"
+    ],
+    "subjects": [
+      "Quản trị học",
+      "Quản trị chất lượng",
+      "Hành vi tổ chức"
+    ],
+    "example": "Lên kế hoạch cho một gian hàng gây quỹ. Chia việc cho ba người, tính chi phí và xác định cần bán bao nhiêu món để hòa vốn.",
+    "url": "https://tuyensinh.ueh.edu.vn/bai-viet/quan-tri-dai-hoc-chinh-quy-chuong-trinh-chuan/",
+    "source": "UEH",
+    "salary": "Nhân viên kinh doanh có dưới 1 năm kinh nghiệm được chào mức 10–20 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-nhan-vien-kinh-doanh.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "logistics": {
+    "summary": "Bạn theo dõi đường đi của hàng hóa từ nhà cung cấp đến người mua và cân đối thời gian giao hàng, lượng tồn kho và chi phí.",
+    "jobs": [
+      "Nhân viên logistics",
+      "Chuyên viên thu mua",
+      "Chuyên viên hoạch định nhu cầu"
+    ],
+    "skills": [
+      "Lập kế hoạch giao hàng",
+      "Theo dõi tồn kho",
+      "Đánh giá nhà cung cấp"
+    ],
+    "subjects": [
+      "Quản trị xuất nhập khẩu",
+      "Quản trị tồn kho và kho vận",
+      "Quản trị vận tải bền vững"
+    ],
+    "example": "Trên bản đồ, chọn ba điểm giao sách và một điểm xuất phát. So sánh hai thứ tự giao theo quãng đường và thời hạn nhận hàng.",
+    "url": "https://tuyensinh.ueh.edu.vn/bai-viet/cu-nhan-dai-hoc-chinh-quy-chuong-trinh-logistics-va-quan-ly-chuoi-cung-ung-tieng-anh-toan-phan/",
+    "source": "UEH – Logistics và quản lý chuỗi cung ứng",
+    "salary": "Nhân viên logistics có dưới 1 năm kinh nghiệm được chào mức 10–15 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-nhan-vien-logistics.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-dien-dien-tu": {
+    "summary": "Bạn tìm hiểu cách mạch và thiết bị điện hoạt động, sau đó học thiết kế, đo kiểm và vận hành hệ thống điện trong nhà ở hoặc nhà máy.",
+    "jobs": [
+      "Kỹ sư điện",
+      "Kỹ sư thiết kế thiết bị điện tử"
+    ],
+    "skills": [
+      "Đọc sơ đồ mạch",
+      "Đo lường điện",
+      "Thiết kế hệ thống điện"
+    ],
+    "subjects": [
+      "Lý thuyết mạch",
+      "Máy điện",
+      "Kỹ thuật điện tử"
+    ],
+    "example": "Trên phần mềm mô phỏng, tạo hai mạch đèn dùng pin ảo mắc nối tiếp và song song. Dự đoán rồi quan sát điều gì xảy ra khi bỏ một bóng.",
+    "url": "https://admission.tnut.edu.vn/nganh/kdt",
+    "source": "ĐH Kỹ thuật Công nghiệp – TNUT",
+    "salary": "Kỹ sư điện có dưới 1 năm kinh nghiệm được chào mức 11–19 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-ky-su-dien.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-o-to": {
+    "summary": "Bạn học cách các bộ phận cơ khí, điện và điều khiển phối hợp trên xe, từ khâu thiết kế và lắp ráp đến chẩn đoán và bảo dưỡng.",
+    "jobs": [
+      "Kỹ sư sản xuất",
+      "Kỹ sư thiết kế ô tô",
+      "Kỹ sư bảo dưỡng ô tô"
+    ],
+    "skills": [
+      "Đọc sơ đồ hệ thống xe",
+      "Chẩn đoán hư hỏng",
+      "Kiểm soát chất lượng lắp ráp"
+    ],
+    "subjects": [
+      "Động cơ ô tô",
+      "Khung gầm ô tô",
+      "Điện và điện tử ô tô"
+    ],
+    "example": "Chọn một mẫu xe và đọc sổ hướng dẫn sử dụng. Lập bảng ba hạng mục bảo dưỡng, mốc thời gian và số kilômét tương ứng.",
+    "url": "https://tuyensinh.viu.edu.vn/kithuatoto.html",
+    "source": "ĐH Công nghiệp Việt – Hung",
+    "salary": "Kỹ sư sản xuất (nhiều lĩnh vực) có dưới 1 năm kinh nghiệm được chào mức 11,8–20 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-ky-su-san-xuat.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-tu-dong-hoa": {
+    "summary": "Bạn học cách kết nối cảm biến, bộ điều khiển và máy móc để dây chuyền tự thực hiện từng thao tác và phản hồi khi điều kiện thay đổi.",
+    "jobs": [
+      "Kỹ sư tự động hóa",
+      "Kỹ sư điều khiển",
+      "Kỹ sư tích hợp robot"
+    ],
+    "skills": [
+      "Lập trình bộ điều khiển",
+      "Đọc tín hiệu cảm biến",
+      "Mô phỏng quy trình tự động"
+    ],
+    "subjects": [
+      "Đo lường và cảm biến",
+      "Điều khiển lập trình PLC",
+      "Kỹ thuật robot"
+    ],
+    "example": "Vẽ sơ đồ cho hệ thống tưới cây tự động. Thử trên giấy ba tình huống đất khô, đất ẩm và không nhận được tín hiệu từ cảm biến.",
+    "url": "https://admission.tnut.edu.vn/nganh/tdh",
+    "source": "ĐH Kỹ thuật Công nghiệp – TNUT",
+    "salary": "Kỹ sư tự động hóa có dưới 1 năm kinh nghiệm được chào mức 10–18 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-ky-su-tu-dong-hoa.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-cong-nghiep": {
+    "summary": "Bạn tìm cách sắp xếp người, máy móc và vật tư để giảm thời gian chờ, hạn chế lỗi và nâng cao năng suất của cả quy trình.",
+    "jobs": [
+      "Kỹ sư sản xuất",
+      "Kỹ sư năng suất",
+      "Chuyên viên quản lý chất lượng"
+    ],
+    "skills": [
+      "Phân tích quy trình",
+      "Theo dõi năng suất",
+      "Kiểm soát chất lượng"
+    ],
+    "subjects": [
+      "Thiết kế hệ thống sản xuất",
+      "Quản lý chất lượng",
+      "Lập kế hoạch sản xuất"
+    ],
+    "example": "Bấm giờ từng bước khi gấp, cho vào phong bì và dán nhãn 10 tờ giấy. Đổi cách bố trí dụng cụ rồi đo lại để xem khâu nào nhanh hơn.",
+    "url": "https://ntt.edu.vn/nganh-ky-thuat-he-thong-cong-nghiep-hoc-gi-co-hoi-viec-lam-sau-tot-nghiep-nhu-the-nao/",
+    "source": "ĐH Nguyễn Tất Thành – Kỹ thuật hệ thống công nghiệp",
+    "salary": "Kỹ sư sản xuất (nhiều lĩnh vực) có dưới 1 năm kinh nghiệm được chào mức 11,8–20 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-ky-su-san-xuat.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ky-thuat-may-tinh": {
+    "summary": "Bạn học cách thiết kế phần cứng và viết phần mềm điều khiển thiết bị, từ vi mạch đến robot và các vật dụng thông minh.",
+    "jobs": [
+      "Lập trình viên nhúng",
+      "Kỹ sư thiết kế vi mạch",
+      "Kỹ sư thiết kế mạch điện tử"
+    ],
+    "skills": [
+      "Lập trình vi điều khiển",
+      "Thiết kế mạch số",
+      "Kết nối phần cứng với phần mềm"
+    ],
+    "subjects": [
+      "Hệ thống nhúng",
+      "Thiết kế vi mạch",
+      "Vi xử lý và vi điều khiển"
+    ],
+    "example": "Trong trình mô phỏng vi điều khiển, thử cho đèn LED ảo nhấp nháy theo hai nhịp. Ghi lại tham số nào làm đèn thay đổi tốc độ.",
+    "url": "https://tuyensinh.uit.edu.vn/nganh-dao-tao/nganh-ky-thuat-may-tinh",
+    "source": "UIT",
+    "salary": "Lập trình viên nhúng mới ra trường, biết C và có dự án phần cứng thực tế, có thể tham khảo mức 10–15 triệu đồng/tháng (2025).",
+    "salaryUrl": "https://imic.edu.vn/tin-tuc-cong-nghe/111/nganh-lap-trinh-nhung-co-de-xin-viec-khong-co-hoi-nghe-nghiep-2025-2030.html",
+    "salarySource": "iMIC – Lập trình nhúng"
+  },
+  "ky-thuat-co-khi": {
+    "summary": "Bạn học cách biến ý tưởng thành bản vẽ và chi tiết máy, lựa chọn phương pháp gia công rồi kiểm tra thiết bị khi vận hành.",
+    "jobs": [
+      "Kỹ sư cơ khí",
+      "Kỹ sư chế tạo máy",
+      "Kỹ sư bảo trì"
+    ],
+    "skills": [
+      "Đọc bản vẽ kỹ thuật",
+      "Dựng mô hình 3D",
+      "Lựa chọn phương pháp gia công"
+    ],
+    "subjects": [
+      "Thiết kế cơ khí",
+      "Công nghệ chế tạo máy",
+      "Gia công CNC"
+    ],
+    "example": "Đo một chiếc kẹp giấy, vẽ lại theo hai góc nhìn và ghi kích thước. Nhờ người khác dựng mô hình bằng giấy chỉ dựa vào bản vẽ.",
+    "url": "https://tuyensinh.viu.edu.vn/kithuatcokhi.html",
+    "source": "ĐH Công nghiệp Việt – Hung",
+    "salary": "Kỹ sư cơ khí có dưới 1 năm kinh nghiệm được chào mức 10,5–18 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-ky-su-co-khi.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  },
+  "ke-toan": {
+    "summary": "Bạn học cách ghi nhận giao dịch, đối chiếu sổ sách và lập báo cáo để người quản lý biết tiền đã được sử dụng ra sao.",
+    "jobs": [
+      "Nhân viên kế toán",
+      "Kế toán quản trị",
+      "Nhân viên kiểm soát nội bộ"
+    ],
+    "skills": [
+      "Ghi sổ kế toán",
+      "Đối chiếu số liệu",
+      "Lập báo cáo tài chính"
+    ],
+    "subjects": [
+      "Kế toán tài chính căn bản",
+      "Kế toán quản trị",
+      "Kiểm toán căn bản"
+    ],
+    "example": "Quỹ lớp đầu ngày có 500.000 đồng, thu thêm 200.000 đồng, chi 85.000 đồng và 40.000 đồng. Lập bảng thu chi rồi tìm độ lệch so với số dư ghi sổ 585.000 đồng.",
+    "url": "https://tuyensinh.ueh.edu.vn/bai-viet/ke-toan-doanh-nghiep-dai-hoc-chinh-quy-chuong-trinh-chuan/",
+    "source": "UEH – Kế toán doanh nghiệp",
+    "salary": "Nhân viên kế toán có dưới 1 năm kinh nghiệm được chào mức 9–14,5 triệu đồng/tháng (bảng lương 2026).",
+    "salaryUrl": "https://jobsgo.vn/muc-luong-nhan-vien-ke-toan.html",
+    "salarySource": "JobsGO – bảng lương theo kinh nghiệm"
+  }
+}
