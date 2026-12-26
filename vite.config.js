@@ -3,8 +3,9 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 export default defineConfig({
-  root: 'frontend', base: './',
+  root: 'frontend',
+  base: './',
   plugins: [react(), tailwindcss(), viteSingleFile()],
-  server: { fs:{allow:['..']} },
-  build: {outDir:'../dist', emptyOutDir:true, target:'es2022'}
+  server: { fs: { allow: ['..'] } },
+  build: { outDir: '../dist', emptyOutDir: true, target: 'es2022' },
 })
