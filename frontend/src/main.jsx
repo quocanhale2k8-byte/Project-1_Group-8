@@ -38,6 +38,11 @@ function App(){
   warn('')
  }
  function find(query){setFilters({...blank,...query});location.hash='search'}
+ function chooseProgram(programId){
+  const next='#cost/'+programId
+  history.replaceState(null,'',next)
+  setHash(next)
+ }
  const p=rows.find(row=>row.id===id)
  let page
  switch(route){
@@ -45,13 +50,13 @@ function App(){
   case 'search':page=<Search {...{filters,setFilters,selected,toggle,picks}}/>;break
   case 'compare':page=<Compare {...{picks,toggle}}/>;break
   case 'quiz':page=<Quiz {...{quiz,setQuiz,find}}/>;break
-  case 'cost':page=<Cost key={id} p={p||picks[0]||rows[0]}/>;break
+  case 'cost':page=<Cost onChoose={chooseProgram} p={p||picks[0]||rows[0]}/>;break
   case 'guide':page=<Guide/>;break
   default:page=<Home find={find}/>
  }
  return <div className="shell">
  <Header route={route||'home'} count={selected.length}/>
- <main key={hash}>{page}</main>
+ <main key={route}>{page}</main>
  {message&&<div className="warning between" role="alert">{message}<a href="#compare">So sánh</a><button className="link" onClick={()=>warn('')}>Đóng</button></div>}
  <footer><b>UniPath</b><small>Tra cứu ngành học và chi phí đại học.</small></footer>
  </div>

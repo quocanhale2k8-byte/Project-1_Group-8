@@ -10,7 +10,7 @@ export function Home({find}){
  <div className="duo home-top">
   <section><h1>Tìm ngành học và trường đại học</h1><p className="lead">Xem nội dung học, học phí và những lựa chọn bạn đang cân nhắc.</p>
   <form onSubmit={e=>{e.preventDefault();find({q,city})}}>
-  <div className="home-input"><label>Tên ngành hoặc trường<input type="search" placeholder="Bạn muốn tìm ngành hay trường nào?" value={q} onChange={e=>setQ(e.target.value)}/></label><City value={city} onChange={setCity}/></div>
+  <div className="home-input"><label>Tên ngành hoặc trường<input type="search" placeholder="Ví dụ: KHMT, Marketing, TDTU" value={q} onChange={e=>setQ(e.target.value)}/></label><City value={city} onChange={setCity}/></div>
   <div className="actions"><button className="primary">Tìm kiếm</button><button className="link desktop" type="button" onClick={()=>find({})}>Xem tất cả ngành học</button></div></form></section>
   <section className="quiz-promo"><h2>Chưa biết chọn ngành?</h2><p>Thử trả lời vài câu về sở thích và cách bạn học.</p><small>12 câu · Khoảng 5 phút</small><a className="button w-full" href="#quiz">Làm trắc nghiệm</a></section>
  </div>
@@ -47,7 +47,7 @@ export function Search({filters,setFilters,selected,toggle,picks}){
  <div className="criteria">{[filters.city,groups.find(g=>g.id===filters.group)?.name,majors.find(m=>m.id===filters.major)?.name,filters.year,filters.cap&&'Tối đa '+amount(filters.cap).toLocaleString('vi-VN')+' đ'].filter(Boolean).join(' · ')}</div>
  {!data.length&&<div className="empty"><h2>Chưa có kết quả phù hợp</h2><p>Thử tên ngắn hơn hoặc bỏ giới hạn học phí. Danh sách chỉ gồm những chương trình đã có nguồn học phí.</p><button onClick={reset}>Xóa bộ lọc</button></div>}
  {data.slice(0,limit).map(p=><article key={p.id} className="result">
- <div className="text-[15px]">{p.school} · {p.city}</div>
+ <div className="text-[15px]">{p.school}{!p.school.includes(p.city)&&' · '+p.city}</div>
  <div className="between title-line"><h2><a href={'#detail/'+p.id}>{p.major}</a></h2><b>{tuition(p)}</b></div>
  <small>{p.year} · {p.low===p.high?'Học phí tham khảo':'Khung học phí chung'}</small>
  <div className="between mt-5"><a href={'#detail/'+p.id} aria-label={'Xem chi tiết '+p.major+' '+p.short}>Xem chi tiết</a><SelectProgram {...{p,selected,toggle}} small/></div></article>)}

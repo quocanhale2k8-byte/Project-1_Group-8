@@ -8,16 +8,16 @@ function preset(p,kind='shared'){
  const c=costs[p.city]||costs['Khác']
  return {kind,rent:c[kind]??0,food:c.food,travel:c.travel,other:c.other,low:p.low,high:p.high,months:'10',once:2000000,budget:'',manual:false}
 }
-export function Cost({p}){
- const [id,setId]=useState(p.id)
+export function Cost({p,onChoose}){
+ const id=p.id
  const [f,set]=useState(()=>preset(p))
- const program=rows.find(r=>r.id===id)
+ const program=p
  const c=costs[program.city]||costs['Khác']
  const local=rows.filter(r=>r.city===program.city)
  const schools=[...new Map(local.map(r=>[r.universityId,r])).values()]
  function choose(r){
   const same=r.city===program.city
-  setId(r.id)
+  onChoose(r.id)
   set({...f,...(same?{}:{...preset(r,f.kind),months:f.months,budget:f.budget,once:f.once}),manual:false,low:r.low,high:r.high})
  }
  function update(k,v){set({...f,[k]:v,...(k==='low'?{high:v}:{})})}

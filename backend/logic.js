@@ -10,13 +10,24 @@ export function amount(value) {
  const n=Number(s.replace(/\./g,''))
  return Number.isSafeInteger(n) && n<=1_000_000_000 ? n:null
 }
+const shortcuts = new Map(Object.entries({
+ cntt:'cong-nghe-thong-tin',khmt:'khoa-hoc-may-tinh',kthpm:'ky-thuat-phan-mem',ktpm:'ky-thuat-phan-mem',
+ attt:'an-toan-thong-tin',httt:'he-thong-thong-tin',tmdt:'thuong-mai-dien-tu',
+ qtkd:'quan-tri-kinh-doanh',ttdpt:'truyen-thong-da-phuong-tien',ktmt:'ky-thuat-may-tinh'
+}))
 export function filterPrograms(rows,filters={}) {
  const {q='',city='',group='',year='',cap='',sort='asc',major=''}=filters
  const max=cap===''? Infinity: amount(cap)
  if(max===null)throw Error('Nhập học phí từ 0 đến 1.000.000.000 đồng.')
- const terms=fold(q).split(' ')
+ const query=fold(q)
+ const words=query.split(' ')
+ const alias=words.map(word=>shortcuts.get(word)).find(Boolean)
+ // Ưu tiên tên ngành nguyên cụm, tránh lấy từng từ rời trong tên trường.
+ const exact=alias||rows.find(p=>fold(p.major)===query||fold(p.majorId)===query)?.majorId
+ const terms=words.filter(word=>!shortcuts.has(word))
  const results=rows.filter(p=> {
-  const key=fold([p.school,p.short,p.major,p.city,p.majorId,p.groupName,p.universityId].join(' '))
+  if(exact && p.majorId!==exact)return false
+  const key=fold([p.school,p.short,p.major,p.city,p.majorId,p.universityId].join(' '))
   return terms.every(term=>key.includes(term)) && (!major||p.majorId===major) &&
    (!city||p.city===city)&&(!group||p.group===group)&&(!year||p.year===year)&&p.high<=max
  })

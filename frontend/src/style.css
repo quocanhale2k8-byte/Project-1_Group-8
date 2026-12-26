@@ -162,6 +162,7 @@ details[open]>summary:after{content:'−'}
  .compare tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:var(--border);gap:10px 13px;padding:16px 0}
  .compare.n3 tr{grid-template-columns:repeat(3,minmax(0,1fr))}
  .compare th,.compare td{border:0;font-size:15px;padding:0}
+ .compare td::before{content:attr(data-school);display:block;color:#555;font-size:13px;margin-bottom:4px}
  .compare th:first-child{grid-column:1/-1;width:auto}
  .compare thead th:first-child{display:none}
  .compare thead a{font-size:18px}
@@ -173,6 +174,8 @@ details[open]>summary:after{content:'−'}
  .guide-body{gap:16px}.guide>details{padding:19px 0}
  dialog{padding:24px}
 }
+@media(max-width:960px){.home-top h1,.quiz-promo h2{text-wrap:balance}}
 @media(max-width:370px){.shell{width:calc(100% - 30px)}.result-head{margin-left:125px}.result-head select{font-size:13px}.between{gap:10px}button.primary{min-width:130px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.shell{width:100%}.site{min-height:42px}main{margin:20px 0}.site nav,button:not(.link),.button,button.link,footer,.calculator>section>.actions,.note,.site button.menu{display:none!important}.calculator{display:block}.totals{position:static;break-inside:avoid;margin-top:28px}.formgrid{grid-template-columns:1fr 1fr;gap:5px}.compare tr{break-inside:avoid}.compare th,.compare td{padding:8px 10px 8px 0;font-size:12px}.scrolltable{overflow:visible}select,input{min-height:0!important;padding:2px!important}.compare tr:last-child{display:none}}
+@media print{.shell{width:100%}.site{min-height:42px}main{margin:20px 0}.site nav,button:not(.link),.button,button.link,footer,.calculator>section>.actions,.site button.menu{display:none!important}.calculator{display:block}.totals{position:static;break-inside:avoid;margin-top:28px}.formgrid{grid-template-columns:1fr 1fr;gap:5px}.compare tr{break-inside:avoid}.compare th,.compare td{padding:8px 10px 8px 0;font-size:12px}.scrolltable{overflow:visible}select,input{min-height:0!important;padding:2px!important}.compare tr:last-child{display:none}}
+

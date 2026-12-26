@@ -34,7 +34,7 @@ export function Compare({picks,toggle}){
  {picks.length===3&&<small className="only-mobile">Vuốt ngang để xem đủ ba lựa chọn.</small>}
  <div className="scrolltable" role="region" aria-label="Bảng so sánh" tabIndex={0}>
  <table className={'compare n'+picks.length}><thead><tr><th scope="col" aria-label="Tiêu chí"></th>{picks.map(p=><th key={p.id} scope="col"><a href={'#detail/'+p.id}>{p.short}</a><p>{p.major}</p><small>{p.city}</small><button className="link" onClick={()=>toggle(p.id)}>Bỏ chọn</button></th>)}</tr></thead>
- <tbody>{metrics.map(([name,render])=><tr key={name}><th scope="row">{name}</th>{picks.map(p=><td key={p.id}>{render(p)}</td>)}</tr>)}</tbody></table></div>
+ <tbody>{metrics.map(([name,render])=><tr key={name}><th scope="row">{name}</th>{picks.map(p=><td key={p.id} data-school={p.short}>{render(p)}</td>)}</tr>)}</tbody></table></div>
  <button onClick={()=>window.print()} className="mt-8">In bảng so sánh</button></>}
  </section>
 }
